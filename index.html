@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SuperNotes</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="/supernotes/">
+<meta http-equiv="refresh" content="0; url=/supernotes/">
+<script>
+  // Google's sign-in flow can bounce back to the bare origin. Without this page that
+  // was a GitHub 404; now it hands you straight back to the app, query and hash intact.
+  location.replace('/supernotes/' + location.search + location.hash);
+</script>
+<style>
+  body{margin:0;height:100vh;display:grid;place-items:center;background:#0f1216;color:#e8edf4;
+       font:16px/1.6 ui-sans-serif,system-ui,-apple-system,sans-serif}
+  a{color:#4c8dff}
+  .logo{width:56px;height:56px;border-radius:16px;margin:0 auto 14px;
+        background:linear-gradient(135deg,#4c8dff,#7c5cff);display:grid;place-items:center;
+        font-weight:800;color:#fff}
+</style>
+</head>
+<body>
+  <div style="text-align:center">
+    <div class="logo">SN</div>
+    <p>Taking you to <a href="/supernotes/">SuperNotes</a>…</p>
+  </div>
+</body>
+</html>
